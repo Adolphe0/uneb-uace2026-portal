@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Desk - UNEB UACE 2026 Support Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="timetable.html">Timetable</a></li>
+        <li><a href="helpdesk.html">Help Desk</a></li>
+        <li><a href="https://uneb.ac.ug/">Visit UNEB</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Candidate And Parent Help Desk</h2>
+      <p>Submit your question or report an issue below. Fields marked with * are compulsory.</p>
+
+      <form action="#" method="post">
+        <label for="fullname">Full Name </label>
+        <input type="text" id="fullname" name="fullname" required>
+
+        <label for="email">Email Address </label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Telephone Number </label>
+        <input type="tel" id="phone" name="phone" placeholder="+256 700 000000" required>
+
+        <!-- Pattern explanation: Starts with capital 'U' followed by 4 digits (centre number),
+             a forward slash '/', and 3 digits (candidate number), e.g., U0001/501 -->
+        <label for="indexno">UACE Index Number  (Format: U0001/501)</label>
+        <input type="text" id="indexno" name="indexno" pattern="U[0-9]{4}/[0-9]{3}"
+               title="Enter a valid UNEB index number like U0001/501" required>
+
+        <label for="district">District </label>
+        <select id="district" name="district" required>
+          <option value="">Select your district </option>
+          <option value="Kampala">Kampala</option>
+          <option value="Gulu">Gulu</option>
+          <option value="Mbarara">Mbarara</option>
+          <option value="Jinja">Jinja</option>
+          <option value="Mbale">Mbale</option>
+        </select>
+
+        <label>Who is asking? </label>
+        <div class="inline-group">
+          <label><input type="radio" name="usertype" value="Candidate" required> Candidate</label>
+          <label><input type="radio" name="usertype" value="Parent"> Parent</label>
+          <label><input type="radio" name="usertype" value="School"> School</label>
+        </div>
+
+        <label>Topic of Enquiry</label>
+        <div class="inline-group">
+          <label><input type="checkbox" name="topic" value="Timetable"> Timetable</label>
+          <label><input type="checkbox" name="topic" value="Rules"> Exam Rules</label>
+          <label><input type="checkbox" name="topic" value="Malpractice"> Report Malpractice</label>
+          <label><input type="checkbox" name="topic" value="IndexIssue"> Index Number Issue</label>
+        </div>
+
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Submit Enquiry</button>
+      </form>
+
+      <p>
+        <a href="https://uneb.ac.ug" target="_blank" rel="noopener noreferrer" class="btn-uneb">UNEB SITE</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Contact: +256 414 286 635 | Email: uneb@uneb.ac.ug | Toll-Free: 0800 111 427</p>
+    <p>Physical Address: Plot 35, Martyrs Way, Ntinda, P.O. Box 7066, Kampala, Uganda</p>
+    <p>&copy; 2026 Uganda National Examinations Board (UNEB). All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
